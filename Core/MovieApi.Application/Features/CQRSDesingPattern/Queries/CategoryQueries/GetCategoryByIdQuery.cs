@@ -10,5 +10,9 @@ namespace MovieApi.Application.Features.CQRSDesingPattern.Queries.CategoryQuerie
     {
         public int CategoryId { get; set; }
 
+        public GetCategoryByIdQuery(int categoryId)
+        {
+            CategoryId = categoryId;
+        }
     }
 }

@@ -9,3 +9,15 @@ C:\Users\Büşra\Documents\GitHub\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0
 C:\Users\Büşra\Documents\GitHub\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\refint\MovieApi.Domain.dll
 C:\Users\Büşra\Documents\GitHub\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\MovieApi.Domain.pdb
 C:\Users\Büşra\Documents\GitHub\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\ref\MovieApi.Domain.dll
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\bin\Debug\net9.0\MovieApi.Domain.deps.json
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\bin\Debug\net9.0\MovieApi.Domain.dll
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\bin\Debug\net9.0\MovieApi.Domain.pdb
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\MovieApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\MovieApi.Domain.AssemblyInfoInputs.cache
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\MovieApi.Domain.AssemblyInfo.cs
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\MovieApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\MovieApi.Domain.sourcelink.json
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\MovieApi.Domain.dll
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\refint\MovieApi.Domain.dll
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\MovieApi.Domain.pdb
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Core\MovieApi.Domain\obj\Debug\net9.0\ref\MovieApi.Domain.dll

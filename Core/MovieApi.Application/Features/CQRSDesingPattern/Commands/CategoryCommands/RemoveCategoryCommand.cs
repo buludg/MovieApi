@@ -9,7 +9,10 @@ namespace MovieApi.Application.Features.CQRSDesingPattern.Commands.CategoryComma
     public class RemoveCategoryCommand
     {
         public int CategoryId { get; set; }
-      
 
+        public RemoveCategoryCommand(int categoryId)
+        {
+            CategoryId = categoryId;
+        }
     }
 }

@@ -4734,11 +4734,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj",
+      "projectUniqueName": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj",
       "projectName": "MovieApi.Persistence",
-      "projectPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj",
+      "projectPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj",
       "packagesPath": "C:\\Users\\Büşra\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\Infrastructure\\MovieApi.Persistence\\obj\\",
+      "outputPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Infrastructure\\MovieApi.Persistence\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -4759,8 +4759,8 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\Core\\MovieApi.Domain\\MovieApi.Domain.csproj": {
-              "projectPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\Core\\MovieApi.Domain\\MovieApi.Domain.csproj"
+            "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Domain\\MovieApi.Domain.csproj": {
+              "projectPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Domain\\MovieApi.Domain.csproj"
             }
           }
         }

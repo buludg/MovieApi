@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "4CbMLxZMTpc=",
+  "dgSpecHash": "2WqW7K8Kz8k=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\Core\\MovieApi.Application\\MovieApi.Application.csproj",
+  "projectFilePath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\MovieApi.Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Büşra\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\Büşra\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

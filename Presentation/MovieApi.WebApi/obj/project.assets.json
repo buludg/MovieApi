@@ -1007,6 +1007,57 @@
           "buildTransitive/Mono.TextTemplating.targets": {}
         }
       },
+      "Swashbuckle.AspNetCore.Swagger/9.0.1": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.OpenApi": "1.6.23"
+        },
+        "compile": {
+          "lib/net9.0/Swashbuckle.AspNetCore.Swagger.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/Swashbuckle.AspNetCore.Swagger.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
+      },
+      "Swashbuckle.AspNetCore.SwaggerGen/9.0.1": {
+        "type": "package",
+        "dependencies": {
+          "Swashbuckle.AspNetCore.Swagger": "9.0.1"
+        },
+        "compile": {
+          "lib/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
+            "related": ".pdb;.xml"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore.SwaggerUI/9.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
+      },
       "System.ClientModel/1.0.0": {
         "type": "package",
         "dependencies": {
@@ -1623,6 +1674,20 @@
             "assetType": "runtime",
             "rid": "win"
           }
+        }
+      },
+      "MovieApi.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "MovieApi.Domain": "1.0.0",
+          "MovieApi.Persistence": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/MovieApi.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/MovieApi.Application.dll": {}
         }
       },
       "MovieApi.Domain/1.0.0": {
@@ -3573,6 +3638,60 @@
         "readme.md"
       ]
     },
+    "Swashbuckle.AspNetCore.Swagger/9.0.1": {
+      "sha512": "4/9tBsbeCN+ewwqjEBPq3BszNE9tOvA1iDogwT7qW7L0Uh942IozhtF9VaICD70XyZIlKNiHjc2Vt5QE09P4nw==",
+      "type": "package",
+      "path": "swashbuckle.aspnetcore.swagger/9.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net8.0/Swashbuckle.AspNetCore.Swagger.dll",
+        "lib/net8.0/Swashbuckle.AspNetCore.Swagger.pdb",
+        "lib/net8.0/Swashbuckle.AspNetCore.Swagger.xml",
+        "lib/net9.0/Swashbuckle.AspNetCore.Swagger.dll",
+        "lib/net9.0/Swashbuckle.AspNetCore.Swagger.pdb",
+        "lib/net9.0/Swashbuckle.AspNetCore.Swagger.xml",
+        "package-readme.md",
+        "swashbuckle.aspnetcore.swagger.9.0.1.nupkg.sha512",
+        "swashbuckle.aspnetcore.swagger.nuspec"
+      ]
+    },
+    "Swashbuckle.AspNetCore.SwaggerGen/9.0.1": {
+      "sha512": "Za5w1NfLMF0Tt4GTgC491wfmuuMwNw8A5nwZuytpBd4UXYZxkwNJa3QnRYGbUQD9MjLzQCYnKc8rMrr5LglW6A==",
+      "type": "package",
+      "path": "swashbuckle.aspnetcore.swaggergen/9.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll",
+        "lib/net8.0/Swashbuckle.AspNetCore.SwaggerGen.pdb",
+        "lib/net8.0/Swashbuckle.AspNetCore.SwaggerGen.xml",
+        "lib/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll",
+        "lib/net9.0/Swashbuckle.AspNetCore.SwaggerGen.pdb",
+        "lib/net9.0/Swashbuckle.AspNetCore.SwaggerGen.xml",
+        "package-readme.md",
+        "swashbuckle.aspnetcore.swaggergen.9.0.1.nupkg.sha512",
+        "swashbuckle.aspnetcore.swaggergen.nuspec"
+      ]
+    },
+    "Swashbuckle.AspNetCore.SwaggerUI/9.0.1": {
+      "sha512": "UuU+RvZbJZmnciVzi8G0jb3c6xeA4O8pQGrxl30eCK3pRNvurzZgS6shEei27q9wgvp0/UrTUNUM/a1kSlTfzw==",
+      "type": "package",
+      "path": "swashbuckle.aspnetcore.swaggerui/9.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll",
+        "lib/net8.0/Swashbuckle.AspNetCore.SwaggerUI.pdb",
+        "lib/net8.0/Swashbuckle.AspNetCore.SwaggerUI.xml",
+        "lib/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll",
+        "lib/net9.0/Swashbuckle.AspNetCore.SwaggerUI.pdb",
+        "lib/net9.0/Swashbuckle.AspNetCore.SwaggerUI.xml",
+        "package-readme.md",
+        "swashbuckle.aspnetcore.swaggerui.9.0.1.nupkg.sha512",
+        "swashbuckle.aspnetcore.swaggerui.nuspec"
+      ]
+    },
     "System.ClientModel/1.0.0": {
       "sha512": "I3CVkvxeqFYjIVEP59DnjbeoGNfo/+SZrCLpRz2v/g0gpCHaEMPtWSY0s9k/7jR1rAsLNg2z2u1JRB76tPjnIw==",
       "type": "package",
@@ -4759,6 +4878,11 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "MovieApi.Application/1.0.0": {
+      "type": "project",
+      "path": "../../Core/MovieApi.Application/MovieApi.Application.csproj",
+      "msbuildProject": "../../Core/MovieApi.Application/MovieApi.Application.csproj"
+    },
     "MovieApi.Domain/1.0.0": {
       "type": "project",
       "path": "../../Core/MovieApi.Domain/MovieApi.Domain.csproj",
@@ -4775,7 +4899,10 @@
       "Microsoft.AspNetCore.OpenApi >= 9.0.21",
       "Microsoft.EntityFrameworkCore >= 9.0.1",
       "Microsoft.EntityFrameworkCore.Design >= 9.0.1",
-      "MovieApi.Persistence >= 1.0.0"
+      "MovieApi.Application >= 1.0.0",
+      "MovieApi.Persistence >= 1.0.0",
+      "Swashbuckle.AspNetCore.SwaggerGen >= 9.0.1",
+      "Swashbuckle.AspNetCore.SwaggerUI >= 9.0.1"
     ]
   },
   "packageFolders": {
@@ -4785,11 +4912,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj",
+      "projectUniqueName": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj",
       "projectName": "MovieApi.WebApi",
-      "projectPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj",
+      "projectPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj",
       "packagesPath": "C:\\Users\\Büşra\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\Presentation\\MovieApi.WebApi\\obj\\",
+      "outputPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -4810,8 +4937,11 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj": {
-              "projectPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj"
+            "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\MovieApi.Application.csproj": {
+              "projectPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\MovieApi.Application.csproj"
+            },
+            "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj": {
+              "projectPath": "C:\\Users\\Büşra\\Documents\\GitHub\\MovieApi\\MovieApi\\Infrastructure\\MovieApi.Persistence\\MovieApi.Persistence.csproj"
             }
           }
         }
@@ -4843,6 +4973,14 @@
           "Microsoft.EntityFrameworkCore.Design": {
             "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
             "suppressParent": "All",
+            "target": "Package",
+            "version": "[9.0.1, )"
+          },
+          "Swashbuckle.AspNetCore.SwaggerGen": {
+            "target": "Package",
+            "version": "[9.0.1, )"
+          },
+          "Swashbuckle.AspNetCore.SwaggerUI": {
             "target": "Package",
             "version": "[9.0.1, )"
           }
