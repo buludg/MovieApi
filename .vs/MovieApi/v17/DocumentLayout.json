@@ -3,16 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9BC7C431-46A7-49D3-B2B6-B30A6F1EBD03}|Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\presentation\\movieapi.webapi\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9BC7C431-46A7-49D3-B2B6-B30A6F1EBD03}|Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj|solutionrelative:presentation\\movieapi.webapi\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\casthandlers\\updatecastcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\casthandlers\\updatecastcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\casthandlers\\removecastcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\casthandlers\\removecastcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\casthandlers\\getcastqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\casthandlers\\getcastqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\casthandlers\\getcastbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\casthandlers\\getcastbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\casthandlers\\createcastcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\casthandlers\\createcastcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BC7C431-46A7-49D3-B2B6-B30A6F1EBD03}|Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\presentation\\movieapi.webapi\\controllers\\castscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BC7C431-46A7-49D3-B2B6-B30A6F1EBD03}|Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj|solutionrelative:presentation\\movieapi.webapi\\controllers\\castscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9BC7C431-46A7-49D3-B2B6-B30A6F1EBD03}|Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\presentation\\movieapi.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9BC7C431-46A7-49D3-B2B6-B30A6F1EBD03}|Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj|solutionrelative:presentation\\movieapi.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9BC7C431-46A7-49D3-B2B6-B30A6F1EBD03}|Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\presentation\\movieapi.webapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9BC7C431-46A7-49D3-B2B6-B30A6F1EBD03}|Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj|solutionrelative:presentation\\movieapi.webapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9BC7C431-46A7-49D3-B2B6-B30A6F1EBD03}|Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\presentation\\movieapi.webapi\\controllers\\tagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BC7C431-46A7-49D3-B2B6-B30A6F1EBD03}|Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj|solutionrelative:presentation\\movieapi.webapi\\controllers\\tagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\taghandlers\\gettagqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\taghandlers\\gettagqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\taghandlers\\createtagcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1E3F68-4C11-473A-8934-E89CA4F9B237}|Core\\MovieApi.Application\\MovieApi.Application.csproj|solutionrelative:core\\movieapi.application\\features\\mediatordesingpattern\\handlers\\taghandlers\\createtagcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,45 +50,134 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Program.cs",
-              "RelativeDocumentMoniker": "Presentation\\MovieApi.WebApi\\Program.cs",
-              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Program.cs",
-              "RelativeToolTip": "Presentation\\MovieApi.WebApi\\Program.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAgwDEAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "UpdateCastCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\UpdateCastCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\UpdateCastCommandHandler.cs",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\UpdateCastCommandHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\UpdateCastCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T17:46:50.215Z",
+              "WhenOpened": "2026-12-07T12:42:44.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RemoveCastCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\RemoveCastCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\RemoveCastCommandHandler.cs",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\RemoveCastCommandHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\RemoveCastCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:42:42.011Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "CategoriesController.cs",
-              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Controllers\\CategoriesController.cs",
-              "RelativeDocumentMoniker": "Presentation\\MovieApi.WebApi\\Controllers\\CategoriesController.cs",
-              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Controllers\\CategoriesController.cs",
-              "RelativeToolTip": "Presentation\\MovieApi.WebApi\\Controllers\\CategoriesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABJAAAAAAAAAA==",
+              "Title": "GetCastQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\GetCastQueryHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\GetCastQueryHandler.cs",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\GetCastQueryHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\GetCastQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T08:30:41.079Z",
+              "WhenOpened": "2026-12-07T12:42:39.923Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MoviesController.cs",
-              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Controllers\\MoviesController.cs",
-              "RelativeDocumentMoniker": "Presentation\\MovieApi.WebApi\\Controllers\\MoviesController.cs",
-              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Controllers\\MoviesController.cs",
-              "RelativeToolTip": "Presentation\\MovieApi.WebApi\\Controllers\\MoviesController.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "GetCastByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\GetCastByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\GetCastByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\GetCastByIdQueryHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\GetCastByIdQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:31:21.074Z",
+              "WhenOpened": "2026-12-07T12:42:35.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateCastCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\CreateCastCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\CreateCastCommandHandler.cs",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\CreateCastCommandHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\CastHandlers\\CreateCastCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:42:24.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetTagQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\TagHandlers\\GetTagQueryHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\TagHandlers\\GetTagQueryHandler.cs",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\TagHandlers\\GetTagQueryHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\TagHandlers\\GetTagQueryHandler.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:35:15.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CastsController.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Controllers\\CastsController.cs",
+              "RelativeDocumentMoniker": "Presentation\\MovieApi.WebApi\\Controllers\\CastsController.cs",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Controllers\\CastsController.cs",
+              "RelativeToolTip": "Presentation\\MovieApi.WebApi\\Controllers\\CastsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:31:06.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateTagCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\TagHandlers\\CreateTagCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\TagHandlers\\CreateTagCommandHandler.cs",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\TagHandlers\\CreateTagCommandHandler.cs",
+              "RelativeToolTip": "Core\\MovieApi.Application\\Features\\MediatorDesingPattern\\Handlers\\TagHandlers\\CreateTagCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:27:43.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\MovieApi.WebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Program.cs",
+              "RelativeToolTip": "Presentation\\MovieApi.WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:22:04.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TagsController.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Controllers\\TagsController.cs",
+              "RelativeDocumentMoniker": "Presentation\\MovieApi.WebApi\\Controllers\\TagsController.cs",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Presentation\\MovieApi.WebApi\\Controllers\\TagsController.cs",
+              "RelativeToolTip": "Presentation\\MovieApi.WebApi\\Controllers\\TagsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:12:07.729Z",
               "EditorCaption": ""
             }
           ]

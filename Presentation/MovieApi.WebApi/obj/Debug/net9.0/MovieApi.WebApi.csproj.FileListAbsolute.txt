@@ -338,3 +338,5 @@ C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\obj\Debug\net9.0\MovieApi.WebApi.pdb
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\obj\Debug\net9.0\MovieApi.WebApi.genruntimeconfig.cache
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\obj\Debug\net9.0\ref\MovieApi.WebApi.dll
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\MediatR.dll
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\MediatR.Contracts.dll
