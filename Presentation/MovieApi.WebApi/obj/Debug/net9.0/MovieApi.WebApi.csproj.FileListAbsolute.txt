@@ -176,6 +176,8 @@ C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\Azure.Core.dll
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\Azure.Identity.dll
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\MediatR.dll
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\MediatR.Contracts.dll
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\Microsoft.Build.Locator.dll
@@ -338,5 +340,3 @@ C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\obj\Debug\net9.0\MovieApi.WebApi.pdb
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\obj\Debug\net9.0\MovieApi.WebApi.genruntimeconfig.cache
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\obj\Debug\net9.0\ref\MovieApi.WebApi.dll
-C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\MediatR.dll
-C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Presentation\MovieApi.WebApi\bin\Debug\net9.0\MediatR.Contracts.dll

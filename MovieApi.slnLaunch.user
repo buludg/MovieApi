@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Presentation\\MovieApi.WebApi\\MovieApi.WebApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
