@@ -305,6 +305,10 @@
               "target": "Package",
               "version": "[9.0.1, )"
             },
+            "Microsoft.ML": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
             "Swashbuckle.AspNetCore.SwaggerGen": {
               "target": "Package",
               "version": "[9.0.1, )"
