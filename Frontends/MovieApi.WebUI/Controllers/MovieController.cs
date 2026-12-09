@@ -32,5 +32,10 @@ namespace MovieApi.WebUI.Controllers
 
             return View();
         }
+        public async Task<IActionResult> MovieDetail()
+        {
+            int id = 0;
+            return View();
+        }
     }
 }
