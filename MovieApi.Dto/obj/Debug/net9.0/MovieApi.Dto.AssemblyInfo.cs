@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MovieApi.Dto")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+370d3b0a024807d327942b977d6785b1a71ceee3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f3d2a6ee5027d99a5bc7d02e244586276aa3a283")]
 [assembly: System.Reflection.AssemblyProductAttribute("MovieApi.Dto")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MovieApi.Dto")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

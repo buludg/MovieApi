@@ -1,14 +1,13 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 using MovieApi.Domain.Entities;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using MovieApi.Persistence.Identity;
 
 namespace MovieApi.Persistence.Context
 {
-    public class MovieContext:DbContext
+    public class MovieContext:IdentityDbContext<AppUser>//app user bir tablo olmak zorunda değil
+                                                        //appuser git ve miras aldığın hangi sınıftan
+                                                        //miaras aldıysan bu sınıfa karşılık gelen ıdentity tablosuna dahil et
     {
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {

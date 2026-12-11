@@ -222,6 +222,22 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "MovieApi.WebApi.Controllers.RegistersController",
+    "Method": "CreateUserRegister",
+    "RelativePath": "api/Registers",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "MovieApi.Application.Features.CQRSDesingPattern.Commands.UserRegisterCommands.CreateUserRegisterCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "MovieApi.WebApi.Controllers.TagsController",
     "Method": "TagList",
     "RelativePath": "api/Tags",
