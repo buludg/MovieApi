@@ -222,6 +222,16 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "MovieApi.WebApi.Controllers.MoviesController",
+    "Method": "GetMovieWithCategory",
+    "RelativePath": "api/Movies/GetMovieWithCategory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "MovieApi.WebApi.Controllers.RegistersController",
     "Method": "CreateUserRegister",
     "RelativePath": "api/Registers",
@@ -235,6 +245,127 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MovieApi.WebApi.Controllers.RegistersController",
+    "Method": "CreateUserRegisterBulk",
+    "RelativePath": "api/Registers/bulk",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "commands",
+        "Type": "System.Collections.Generic.List\u00601[[MovieApi.Application.Features.CQRSDesingPattern.Commands.UserRegisterCommands.CreateUserRegisterCommand, MovieApi.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MovieApi.WebApi.Controllers.ReviewsController",
+    "Method": "ReviewList",
+    "RelativePath": "api/Reviews",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SeriesApi.WebApi.Controllers.SeriesesController",
+    "Method": "SeriesList",
+    "RelativePath": "api/Serieses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SeriesApi.WebApi.Controllers.SeriesesController",
+    "Method": "CreateSeries",
+    "RelativePath": "api/Serieses",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "MovieApi.Application.Features.CQRSDesingPattern.Commands.SeriesCommands.CreateSeriesCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SeriesApi.WebApi.Controllers.SeriesesController",
+    "Method": "DeleteSeries",
+    "RelativePath": "api/Serieses",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SeriesApi.WebApi.Controllers.SeriesesController",
+    "Method": "UpdateSeries",
+    "RelativePath": "api/Serieses",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "MovieApi.Application.Features.CQRSDesingPattern.Commands.SeriesCommands.UpdateSeriesCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SeriesApi.WebApi.Controllers.SeriesesController",
+    "Method": "GetSeries",
+    "RelativePath": "api/Serieses/GetSeries",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SeriesApi.WebApi.Controllers.SeriesesController",
+    "Method": "GetSeriesWithCategory",
+    "RelativePath": "api/Serieses/GetSeriesWithCategory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   },
   {

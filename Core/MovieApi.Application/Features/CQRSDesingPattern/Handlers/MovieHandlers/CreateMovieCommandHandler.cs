@@ -28,7 +28,8 @@ namespace MovieApi.Application.Features.CQRSDesingPattern.Handlers.MovieHandlers
                 Rating = command.Rating,
                 RelaseDate = command.RelaseDate,
                 Status = command.Status,
-                MovieTitle = command.MovieTitle
+                MovieTitle = command.MovieTitle,
+                CategoryId=command.CategoryId
             });
             await _context.SaveChangesAsync();
         }

@@ -81,6 +81,7 @@ C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\www
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\wwwroot\ltr\assets\plugins\datatable\js\jquery.dataTables.min.js
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\wwwroot\ltr\index3.html
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\wwwroot\css\cinema-admin.css
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\wwwroot\Film-Review-Movie-Database\css\ajax-loader.html
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\wwwroot\Film-Review-Movie-Database\userrate_light.html
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\wwwroot\ltr\assets\plugins\notifications\js\lobibox.js
@@ -346,6 +347,7 @@ wwwroot\colorlib-regform-31\fonts\Roboto\Roboto-Thin.ttf
 wwwroot\colorlib-regform-31\fonts\Roboto\Roboto-ThinItalic.ttf
 wwwroot\colorlib-regform-31\index.html
 wwwroot\colorlib-regform-31\readme.txt
+wwwroot\css\cinema-admin.css
 wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\Film-Review-Movie-Database\404.html

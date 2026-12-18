@@ -16,6 +16,9 @@ namespace MovieApi.Domain.Entities
         public int Duration { get; set; }
         public DateTime RelaseDate { get; set; }
         public string CreatedYear { get; set; }
-        public bool Status { get; set; }
+        public string Status { get; set; }
+        public int CategoryId { get; set; }
+        public Category Category { get; set; }
+        public List<Review> Reviews { get; set; }
     }
 }

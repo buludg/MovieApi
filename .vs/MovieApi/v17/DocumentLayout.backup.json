@@ -3,24 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\frontends\\movieapi.webui\\views\\adminlayout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|solutionrelative:frontends\\movieapi.webui\\views\\adminlayout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\frontends\\movieapi.webui\\areas\\admin\\controllers\\admincastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|solutionrelative:frontends\\movieapi.webui\\areas\\admin\\controllers\\admincastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\frontends\\movieapi.webui\\areas\\admin\\views\\movie\\movielist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|solutionrelative:frontends\\movieapi.webui\\areas\\admin\\views\\movie\\movielist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\frontends\\movieapi.webui\\views\\shared\\components\\_adminlayoutscriptscomponentpartial\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|solutionrelative:frontends\\movieapi.webui\\views\\shared\\components\\_adminlayoutscriptscomponentpartial\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\frontends\\movieapi.webui\\viewcomponents\\adminlayoutviewcomponent\\_adminlayoutscriptscomponentpartial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|solutionrelative:frontends\\movieapi.webui\\viewcomponents\\adminlayoutviewcomponent\\_adminlayoutscriptscomponentpartial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\frontends\\movieapi.webui\\areas\\admin\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|solutionrelative:frontends\\movieapi.webui\\areas\\admin\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|c:\\users\\b\u00FC\u015Fra\\documents\\github\\movieapi\\movieapi\\frontends\\movieapi.webui\\areas\\admin\\views\\admincast\\castlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC59D05B-7056-441A-AD83-584866856348}|Frontends\\MovieApi.WebUI\\MovieApi.WebUI.csproj|solutionrelative:frontends\\movieapi.webui\\areas\\admin\\views\\admincast\\castlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,82 +18,36 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Views\\Shared\\Components\\_AdminLayoutScriptsComponentPartial\\Default.cshtml",
-              "RelativeDocumentMoniker": "Frontends\\MovieApi.WebUI\\Views\\Shared\\Components\\_AdminLayoutScriptsComponentPartial\\Default.cshtml",
-              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Views\\Shared\\Components\\_AdminLayoutScriptsComponentPartial\\Default.cshtml",
-              "RelativeToolTip": "Frontends\\MovieApi.WebUI\\Views\\Shared\\Components\\_AdminLayoutScriptsComponentPartial\\Default.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-10T14:18:25.217Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "_AdminLayoutScriptsComponentPartial.cs",
-              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\ViewComponents\\AdminLayoutViewComponent\\_AdminLayoutScriptsComponentPartial.cs",
-              "RelativeDocumentMoniker": "Frontends\\MovieApi.WebUI\\ViewComponents\\AdminLayoutViewComponent\\_AdminLayoutScriptsComponentPartial.cs",
-              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\ViewComponents\\AdminLayoutViewComponent\\_AdminLayoutScriptsComponentPartial.cs",
-              "RelativeToolTip": "Frontends\\MovieApi.WebUI\\ViewComponents\\AdminLayoutViewComponent\\_AdminLayoutScriptsComponentPartial.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T14:16:59.999Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MovieList.cshtml",
-              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Areas\\Admin\\Views\\Movie\\MovieList.cshtml",
-              "RelativeDocumentMoniker": "Frontends\\MovieApi.WebUI\\Areas\\Admin\\Views\\Movie\\MovieList.cshtml",
-              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Areas\\Admin\\Views\\Movie\\MovieList.cshtml",
-              "RelativeToolTip": "Frontends\\MovieApi.WebUI\\Areas\\Admin\\Views\\Movie\\MovieList.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-10T14:07:38.298Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MovieController.cs",
-              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Areas\\Admin\\Controllers\\MovieController.cs",
-              "RelativeDocumentMoniker": "Frontends\\MovieApi.WebUI\\Areas\\Admin\\Controllers\\MovieController.cs",
-              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Areas\\Admin\\Controllers\\MovieController.cs",
-              "RelativeToolTip": "Frontends\\MovieApi.WebUI\\Areas\\Admin\\Controllers\\MovieController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T14:03:28.637Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Views\\AdminLayout\\Index.cshtml",
-              "RelativeDocumentMoniker": "Frontends\\MovieApi.WebUI\\Views\\AdminLayout\\Index.cshtml",
-              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Views\\AdminLayout\\Index.cshtml",
-              "RelativeToolTip": "Frontends\\MovieApi.WebUI\\Views\\AdminLayout\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-10T08:33:58.801Z",
-              "EditorCaption": ""
-            }
-          ]
-        },
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CastList.cshtml",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Areas\\Admin\\Views\\AdminCast\\CastList.cshtml",
+              "RelativeDocumentMoniker": "Frontends\\MovieApi.WebUI\\Areas\\Admin\\Views\\AdminCast\\CastList.cshtml",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Areas\\Admin\\Views\\AdminCast\\CastList.cshtml",
+              "RelativeToolTip": "Frontends\\MovieApi.WebUI\\Areas\\Admin\\Views\\AdminCast\\CastList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMgEAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T08:11:41.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminCastController.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Areas\\Admin\\Controllers\\AdminCastController.cs",
+              "RelativeDocumentMoniker": "Frontends\\MovieApi.WebUI\\Areas\\Admin\\Controllers\\AdminCastController.cs",
+              "ToolTip": "C:\\Users\\B\u00FC\u015Fra\\Documents\\GitHub\\MovieApi\\MovieApi\\Frontends\\MovieApi.WebUI\\Areas\\Admin\\Controllers\\AdminCastController.cs",
+              "RelativeToolTip": "Frontends\\MovieApi.WebUI\\Areas\\Admin\\Controllers\\AdminCastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T08:09:40.183Z",
+              "EditorCaption": ""
             }
           ]
         }

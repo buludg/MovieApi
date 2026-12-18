@@ -2,10 +2,10 @@
 
 namespace MovieApi.WebUI.Areas.Admin.Controllers
 {
-    public class MovieController : Controller
+    [Area("Admin")]
+    public class AdminCastController : Controller
     {
-        [Area("Admin")]
-        public IActionResult MovieList()
+        public IActionResult CastList()
         {
             return View();
         }

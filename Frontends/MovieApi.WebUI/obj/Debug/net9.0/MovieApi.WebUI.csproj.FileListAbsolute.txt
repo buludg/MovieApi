@@ -35,6 +35,7 @@ C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\obj
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\obj\Debug\net9.0\compressed\zzp2bvgfdy-rt2i55lt51.gz
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\obj\Debug\net9.0\compressed\70rgxt3zpl-133zhs2p8o.gz
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\obj\Debug\net9.0\compressed\coedi3sxt9-oapm0uvoo5.gz
+C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\obj\Debug\net9.0\compressed\9nzfyg6syg-g59skjnd4m.gz
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\obj\Debug\net9.0\compressed\5rqji3p3d4-b9sayid5wm.gz
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\obj\Debug\net9.0\compressed\x9usd1qob4-61n19gt1b8.gz
 C:\Users\Büşra\Documents\GitHub\MovieApi\MovieApi\Frontends\MovieApi.WebUI\obj\Debug\net9.0\compressed\jxwdj3222p-8bnxzla6wz.gz

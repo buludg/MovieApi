@@ -15,10 +15,22 @@ namespace MovieApi.Persistence.Context
             optionsBuilder.UseSqlServer("Server=DESKTOP-JSHUUEK\\SQLEXPRESS;initial catalog=MovieContext;integrated" +
                 " security=true;TrustServerCertificate=true;");
         }
+        protected override void OnModelCreating(ModelBuilder builder)
+        {
+            base.OnModelCreating(builder);
+
+            builder.Entity<Review>()
+                .HasOne<AppUser>()
+                .WithMany()
+                .HasForeignKey(r=>r.UserId)
+                .OnDelete(DeleteBehavior.Cascade);
+        }
         public DbSet<Category>Categories { get; set; }
         public DbSet<Movie> Movies { get; set; }
         public DbSet<Cast> Casts { get; set; }
         public DbSet<Review> Reviews { get; set; }
         public DbSet<Tag> Tags { get; set; }
+
+        public DbSet<Series> Serieses { get; set; }
     }
 }

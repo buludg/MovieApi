@@ -16,6 +16,6 @@ namespace MovieApi.Application.Features.CQRSDesingPattern.Results.MovieResults
         public int Duration { get; set; }
         public DateTime RelaseDate { get; set; }
         public string CreatedYear { get; set; }
-        public bool Status { get; set; }
+        public string Status { get; set; }
     }
 }
