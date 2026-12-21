@@ -1,0 +1,153 @@
+﻿@model CreateAdminCastDto
+@{
+    ViewData["Title"] = "Yeni Oyuncu/Ekip Ekle";
+    Layout = "~/Views/AdminLayout/Index.cshtml"; 
+}
+
+<style>
+    .cast-form-card {
+        background: #0d0e14;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        border: 1px solid #eef0f3;
+        padding: 30px;
+        max-width: 850px;
+        margin: 20px auto;
+    }
+
+    .cast-form-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid #eef0f3;
+        padding-bottom: 15px;
+        margin-bottom: 25px;
+    }
+
+        .cast-form-header h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin: 0;
+        }
+
+    .form-label {
+        font-weight: 500;
+        color: #334155;
+        font-size: 0.9rem;
+        margin-bottom: 6px;
+    }
+
+    .form-control {
+        border-radius: 8px;
+        border: 1px solid #cbd5e1;
+        padding: 10px 14px;
+        font-size: 0.95rem;
+        transition: all 0.2s ease;
+    }
+
+        .form-control:focus {
+            border-color: #6366f1;
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+        }
+
+    .optional-badge {
+        font-size: 0.75rem;
+        color: #64748b;
+        font-weight: 400;
+        margin-left: 5px;
+    }
+
+    .btn-save {
+        background-color: #6366f1;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 24px;
+        font-weight: 500;
+        transition: background-color 0.2s;
+    }
+
+        .btn-save:hover {
+            background-color: #4f46e5;
+            color: #fff;
+        }
+
+    .btn-cancel {
+        background-color: #f1f5f9;
+        color: #475569;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 20px;
+        font-weight: 500;
+        text-decoration: none;
+    }
+
+        .btn-cancel:hover {
+            background-color: #e2e8f0;
+            color: #1e293b;
+        }
+</style>
+
+<div class="container-fluid">
+    <div class="cast-form-card">
+        <div class="cast-form-header">
+            <h3><i class="bi bi-person-plus me-2 text-primary"></i>Yeni Cast Ekle</h3>
+            <a asp-area="Admin" asp-controller="AdminCast" asp-action="CastList" class="btn-cancel btn-sm">
+                <i class="bi bi-arrow-left me-1"></i> Listeye Dön
+            </a>
+        </div>
+
+        <form method="post" asp-area="Admin" asp-controller="AdminCast" asp-action="CreateCast">
+            <div class="row g-3">
+                <!-- Ad -->
+                <div class="col-md-6">
+                    <label asp-for="Name" class="form-label">Ad</label>
+                    <input type="text" asp-for="Name" class="form-control" placeholder="Örn: Cillian" required />
+                </div>
+
+                <!-- Soyad -->
+                <div class="col-md-6">
+                    <label asp-for="Surname" class="form-label">Soyad</label>
+                    <input type="text" asp-for="Surname" class="form-control" placeholder="Örn: Murphy" required />
+                </div>
+
+                <!-- Ünvan / Rol (Title) -->
+                <div class="col-md-6">
+                    <label asp-for="Title" class="form-label">Ünvan / Rol</label>
+                    <input type="text" asp-for="Title" class="form-control" placeholder="Örn: Oyuncu, Yönetmen" required />
+                </div>
+
+                <!-- Görsel URL -->
+                <div class="col-md-6">
+                    <label asp-for="ImageUrl" class="form-label">Görsel URL</label>
+                    <input type="url" asp-for="ImageUrl" class="form-control" placeholder="https://..." required />
+                </div>
+
+                <!-- Kısa Özet (Overwill) -->
+                <div class="col-12">
+                    <label asp-for="Overwill" class="form-label">
+                        Kısa Özet <span class="optional-badge">(İsteğe bağlı)</span>
+                    </label>
+                    <textarea asp-for="Overwill" class="form-control" rows="2" placeholder="Kişi hakkında kısa bir ön bilgi..."></textarea>
+                </div>
+
+                <!-- Biyografi -->
+                <div class="col-12">
+                    <label asp-for="Biography" class="form-label">
+                        Biyografi <span class="optional-badge">(İsteğe bağlı)</span>
+                    </label>
+                    <textarea asp-for="Biography" class="form-control" rows="4" placeholder="Detaylı biyografi bilgisi..."></textarea>
+                </div>
+
+                <!-- Butonlar -->
+                <div class="col-12 d-flex justify-content-end gap-2 mt-4 pt-3 border-top">
+                    <a asp-area="Admin" asp-controller="AdminCast" asp-action="CastList" class="btn-cancel">İptal</a>
+                    <button type="submit" class="btn-save">
+                        <i class="bi bi-check2-circle me-1"></i> Kaydet
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

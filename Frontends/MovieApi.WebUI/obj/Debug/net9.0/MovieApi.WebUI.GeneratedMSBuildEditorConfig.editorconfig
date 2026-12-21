@@ -24,6 +24,14 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQWRtaW5DYXN0XENhc3RMaXN0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/Büşra/Documents/GitHub/MovieApi/MovieApi/Frontends/MovieApi.WebUI/Areas/Admin/Views/AdminCast/CreateCast.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQWRtaW5DYXN0XENyZWF0ZUNhc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Büşra/Documents/GitHub/MovieApi/MovieApi/Frontends/MovieApi.WebUI/Areas/Admin/Views/AdminCast/UpdateCast.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQWRtaW5DYXN0XFVwZGF0ZUNhc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/Büşra/Documents/GitHub/MovieApi/MovieApi/Frontends/MovieApi.WebUI/Areas/Admin/Views/AdminCategory/CategoryList.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQWRtaW5DYXRlZ29yeVxDYXRlZ29yeUxpc3QuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
